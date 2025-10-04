@@ -1,0 +1,508 @@
+*{
+    box-sizing: border-box;
+}
+
+.mulish-regular {
+    font-family: "Mulish", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+}
+
+.pt-sans-regular {
+    font-family: "PT Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    background-color: #383838;
+    padding: 0;
+    margin: 0;
+}
+.beginBar {
+    height: 50px;
+    background-color: #313131;
+}
+.finalBar {
+    margin-top: 20px;
+    height: 50px;
+    background-color: #313131;
+}
+
+/* Elementos, estilo principal, el flex se añade luego */
+.container1 { 
+    font-family: "Mulish";
+    font-weight: 700;
+    background-color: rgb(248, 245, 55);
+    border-bottom: #111111 solid 1px;
+    border-right: #111111 solid 1px;
+    color: #111111;
+    padding: 10px;
+}
+
+.container2 {
+    flex-basis: 150px;
+    font-family: "Mulish";
+    font-weight: 700;
+    background-color: rgb(100, 69, 121);
+    border-bottom: #d6d6d6 solid 1px;
+    border-right: #d6d6d6 solid 1px;
+    color: #d6d6d6;
+    padding: 10px;
+}
+.container2::after {
+    content: " Container2: Flex-basis: 150";
+}
+
+.container3 {
+    font-family: "Mulish";
+    font-weight: 700;
+    background-color: rgb(69, 121, 72);
+    border-bottom: #b8bb1c solid 1px;
+    border-right: #b8bb1c solid 1px;
+    color: #b8bb1c;
+    padding: 10px;
+}
+
+.container4 { 
+    font-family: "Mulish";
+    font-weight: 700;
+    background-color: crimson;
+    border-bottom: #111111 solid 1px;
+    border-right: #111111 solid 1px;
+    color: #111111;
+    padding: 10px;
+}
+
+.mainBox1 {
+    margin: 0 auto;
+    max-width: 65%;
+}
+
+
+
+
+
+/* Titulos y explicaciones, estilos para sus divs y letras */
+.aboutDiv {
+    text-align: left;
+    margin-top: 35px;
+    margin-bottom: 8px;
+}
+.aboutText {
+    color: rgb(2, 255, 2);
+    font-family: "Mulish";
+    font-size: 25px;
+}
+
+
+.divTitle {
+    text-align: center;
+    margin-top: 95px;
+    border-top: #111111 solid 1px;
+    border-right: #111111 solid 2px;
+    border-radius: 0px 10px 0px 0px;
+    background-color: #313131;
+}
+.textTitle {
+    color: crimson;
+    font-family: "Mulish";
+    font-size: 40px;
+    font-weight: 800;
+    text-decoration: underline;
+}
+
+
+.subtitleDiv {
+    text-align: left;
+    margin-top: 25px;
+    border-bottom: solid 1px rgb(214, 214, 214);
+}
+.subtitleText {
+    color: rgb(214, 214, 214);
+    font-family: "Mulish";
+    font-size: 28px;
+    font-weight: 500;
+    text-decoration: underline;
+    font-style: italic;
+}
+
+
+.explainDiv {
+    text-align: left;
+    margin-top: 10px;
+    background-color: #313131;
+    border-right: #111111 solid 2px;
+    border-radius: 0px 0px 0px 10px;
+    padding: 10px;
+}
+.explainText {
+    color: rgb(204, 204, 204);
+    font-family: "PT Sans";
+    font-size: 20px;
+    font-weight: 500;
+}
+
+
+
+
+
+
+
+
+
+/* Contenedores de los Elementos */
+.flex1 {
+    display: flex;
+    background-color: #464646;
+}
+
+.flexDirection1 { /* Flex ya tiene por defecto flex-direction:row */
+    display: flex;
+    flex-direction: row;
+    background-color: #464646;
+}
+
+.flexDirection2 {
+    display: flex;
+    flex-direction: column;
+    background-color: #464646;
+}
+
+.flexDirection3 {
+    display: flex;
+    flex-direction: row-reverse;
+    background-color: #464646;
+}
+
+.flexDirection4 {
+    display: flex;
+    flex-direction: column-reverse;
+    background-color: #464646;
+}
+
+.flexWrap1 {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #464646;
+}
+
+
+
+.justifyRow1 {
+    display: flex;
+    justify-content: flex-start;
+    background-color: #464646;
+}
+.justifyRow2 {
+    display: flex;
+    justify-content: flex-end;
+    background-color: #464646;
+}
+.justifyRow3 {
+    display: flex;
+    justify-content: center;
+    background-color: #464646;
+}
+.justifyRow4 {
+    display: flex;
+    justify-content: space-between;
+    background-color: #464646;
+}
+.justifyRow5 {
+    display: flex;
+    justify-content: space-around;
+    background-color: #464646;
+}
+
+.justifyColumn1 {
+    display: flex;
+    flex-direction: column;
+    height: 350PX;
+    justify-content: flex-start;
+    background-color: #464646;
+}
+.justifyColumn2 {
+    display: flex;
+    flex-direction: column;
+    height: 350PX;
+    justify-content: flex-end;
+    background-color: #464646;
+}
+.justifyColumn3 {
+    display: flex;
+    flex-direction: column;
+    height: 350PX;
+    justify-content: center;
+    background-color: #464646;
+}
+.justifyColumn4 {
+    display: flex;
+    flex-direction: column;
+    height: 350PX;
+    justify-content: space-between;
+    background-color: #464646;
+}
+.justifyColumn5 {
+    display: flex;
+    flex-direction: column;
+    height: 350PX;
+    justify-content: space-around;
+    background-color: #464646;
+}
+
+
+
+.alignRow1 {
+    display: flex;
+    height: 250PX;
+    background-color: #464646;
+}
+.alignRow2 {
+    display: flex;
+    height: 250PX;
+    align-items: stretch;
+    background-color: #464646;
+}
+.alignRow3 {
+    display: flex;
+    height: 250PX;
+    align-items: flex-start;
+    background-color: #464646;
+}
+.alignRow4 {
+    display: flex;
+    height: 250PX;
+    align-items: flex-end;
+    background-color: #464646;
+}
+.alignRow5 {
+    display: flex;
+    height: 250PX;
+    align-items: center;
+    background-color: #464646;
+}
+.alignRow6 {
+    display: flex;
+    height: 250PX;
+    align-items: baseline;
+    background-color: #464646;
+}
+
+.alignColumn1 {
+    display: flex;
+    height: 250PX;
+    flex-direction: column;
+    background-color: #464646;
+}
+.alignColumn2 {
+    display: flex;
+    height: 250PX;
+    flex-direction: column;
+    align-items: stretch;
+    background-color: #464646;
+}
+.alignColumn3 {
+    display: flex;
+    height: 250PX;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #464646;
+}
+.alignColumn4 {
+    display: flex;
+    height: 250PX;
+    flex-direction: column;
+    align-items: flex-end;
+    background-color: #464646;
+}
+.alignColumn5 {
+    display: flex;
+    height: 250PX;
+    flex-direction: column;
+    align-items: center;
+    background-color: #464646;
+}
+.alignColumn6 {
+    display: flex;
+    height: 250PX;
+    flex-direction: column;
+    align-items: baseline;
+    background-color: #464646;
+}
+
+
+
+
+.alignSpecial1 {
+    display: flex;
+    height: 250PX;
+    flex-wrap: wrap;
+    align-content: stretch;
+    background-color: #464646;
+}
+.alignSpecial2 {
+    display: flex;
+    min-height: 250PX;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    background-color: #464646;
+}
+.alignSpecial3 {
+    display: flex;
+    height: 250PX;
+    flex-wrap: wrap;
+    align-content: flex-end;
+    background-color: #464646;
+}
+.alignSpecial4 {
+    display: flex;
+    min-height: 250PX;
+    flex-wrap: wrap;
+    align-content: center;
+    background-color: #464646;
+}
+.alignSpecial5 {
+    display: flex;
+    height: 250PX;
+    flex-wrap: wrap;
+    align-content: space-between;
+    background-color: #464646;
+}
+.alignSpecial6 {
+    display: flex;
+    min-height: 250PX;
+    flex-wrap: wrap;
+    align-content: space-around;
+    background-color: #464646;
+}
+
+
+
+
+.alignItems1 {
+    display: flex;
+    height: 250PX;
+    align-items: stretch;
+    background-color: #464646;
+}
+
+
+.alignSelf1 {
+    display: flex;
+    height: 250PX;
+    align-items: flex-start;
+    background-color: #464646;
+}
+
+
+/* Elementos, estilo flex para estos */
+.grow1 {
+    flex-grow: 1;
+}
+
+.grow2 {
+    flex-grow: 1;
+}
+
+.grow2:first-child {
+    flex-grow: 2;
+}
+
+
+
+
+.basis1 {
+    flex-basis: 240px;
+}
+
+
+
+
+.shrink1 {
+    flex-basis: 245px;
+    flex-shrink: 1;
+}
+
+.shrink1:first-child {
+    flex-shrink: 0;
+}
+
+.shrink2 {
+    flex-basis: 245px;
+    flex-shrink: 1;
+}
+
+.shrink2:first-child {
+    flex-shrink: 2;
+}
+
+.basisAndGrow1 {
+    flex-basis: 250px;
+    flex-grow: 1;
+}
+
+.basisAndGrow2 {
+    flex-basis: 200px;
+    flex-grow: 1;
+}
+
+.basisAndGrow3 {
+    flex-basis: 400px;
+    flex-grow: 1;
+}
+
+
+
+
+.order1 {
+    order: 1;
+}
+
+.order2 {
+    order: -2;
+}
+
+.order3 {
+    order: 2;
+}
+
+.order4 {
+    order: -1;
+}
+
+.order5 {
+    order: 0;
+}
+
+
+
+
+.alignItem1 {
+    align-self: flex-start;
+}
+.alignItem2 {
+    align-self: flex-end;
+}
+.alignItem3 {
+    align-self: center;
+}
+.alignItem4 {
+    align-self: baseline;
+}
+.alignItem5 {
+    align-self: stretch;
+}
+
+
+@media screen and (max-width: 1050px) {
+    .mainBox1 {
+        max-width: 85%;
+    }
+
+    .container1 { 
+        height:40px;
+        padding: 10px;
+    }
+}

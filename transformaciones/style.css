@@ -1,0 +1,74 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(32, 22, 34);
+}
+
+section {
+    margin: 0 auto;
+    width: 60%;
+    border: gray solid 2px;
+    display: flex;
+}
+
+.cuadrados {
+    width: 300px;
+    height: 300px;
+    background-color: rgb(83, 83, 83);
+    margin: 20px;
+}
+
+
+
+
+.scale1:hover {
+    transform: scale(.5);
+}
+
+.scale2:hover {
+    transform: scaleX(.5);
+}
+
+.scale3:hover {
+    transform: scaleY(1.5);
+}
+
+
+
+
+.rotate1:hover {
+    transform: rotate(45deg);
+}
+
+.rotate2:hover {
+    rotate: (45deg);
+    transform-origin: top left;
+}
+
+
+
+
+.translate1:hover {
+    transform: translate(10%, 5%);
+}
+
+.translate2:hover {
+    transform: translate(-20px)
+}
+
+.translate3:hover {
+    transform: translateY(3em);
+}
+
+
+
+
+.skew1:hover {
+    transform: skewX(20deg)
+}
+
+.skew2:hover {
+    transform: skewY(20deg) scale(0.4);
+}

@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(47, 40, 49);
+}
+
+div{
+    width: 200px;
+    height: 200px;
+    margin: 40px auto;
+    position: absolute;
+}
+
+.borde1{
+    background-color: lightpink;
+    border: solid 4px lightpink;
+    border-radius: 100% 0%
+}
+
+.borde2{
+    background-color: lightpink;
+    border: solid 4px lightpink;
+    border-radius: 0% 100%
+}
+
+.borde3{
+    position: unset;
+    width: 100px;
+    height: 200px;
+    background-color: lightpink;
+    border: solid 4px lightpink;
+    border-radius: 100% 0% 0% 100% / 50%
+}
+

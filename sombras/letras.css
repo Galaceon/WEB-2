@@ -1,0 +1,98 @@
+body{
+    background-color: rgb(182, 203, 211);
+}
+
+div{
+    width: 100%;
+    height: 200px;
+    margin: auto;
+    display: flex;
+    justify-content: center; /* Alinea horizontalmente */
+    align-items: center; /* Alinea verticalmente */
+}
+
+h1{
+    font-size: 120px;
+}
+
+.sombra1{
+    background-color: #434343;
+}
+
+.sombra2{
+    background-color: #cccccc;
+}
+
+.sombra3{
+    
+    background-color: #f4f4dc;
+}
+
+.sombra4{
+    background-color: #0d8ab8;
+}
+
+.sombra5{
+    background-color: rgb(156, 83, 140);
+}
+
+.sombra6{
+    background-color: #111111;
+}
+
+.titulo1{
+    text-align: center;
+    color: #222222;
+    text-shadow: 0 3px 3px rgba(255, 255, 255, .1);
+}
+
+.titulo2{
+    text-align: center;
+    margin: auto;
+    color: #cccccc;
+    text-shadow: -1px -1px 3px rgba(0, 0, 0, .2),
+        1px 1px 2px rgba(255, 255, 255, .7);
+}
+
+.titulo3{
+    text-align: center;
+    margin: auto;
+    color: #49281f;
+    text-shadow: 4px 4px 0 #f4f4dc,
+    6px 6px 0 #49281f
+}
+
+.titulo4{
+    text-align: center;
+    margin: auto;
+    color: #fff;
+    text-shadow: 1px 1px 0 #cccccc,
+    2px 2px 0 #c9c9c9,
+    3px 3px 0 #bbb,
+    4px 4px 0 #b9b9b9,
+    5px 5px 0 #aaa,
+    6px 6px 0 #a9a9a9,
+    6px 6px 1px rgba(0, 0, 0, .1),
+    0 0 5px rgba(0, 0, 0, .1),
+    1px 1px 3px rgba(0, 0, 0, .3),
+    1px 1px 3px rgba(0, 0, 0, .3),
+    3px 3px 5px rgba(0, 0, 0, .2),
+    5px 5px 10px rgba(0, 0, 0, .25),
+    10px 10px 10px rgba(0, 0, 0, .2),
+    20px 20px 20px rgba(0, 0, 0, .15);
+}
+
+.titulo5{
+    text-align: center;
+    margin: auto;
+    color: transparent;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, .4);
+}
+
+.titulo6{
+    text-align: center;
+    margin: auto;
+    text-shadow: 0 0 5px #fff,
+            0 0 20px #51e225,
+                0 0 30px #51e225;
+}

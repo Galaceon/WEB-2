@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+}
+
+.courierBold {
+    font-family: "courier-std", monospace;
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+/* BODY AND CORE */
+body {
+    margin: 0px;
+    background-color:black;
+    background-image:
+    radial-gradient(rgb(207, 68, 68), rgba(255,255,255,.2) 2px, transparent 40px),
+    radial-gradient(rgb(226, 35, 35), rgba(255,255,255,.15) 1px, transparent 30px),
+    radial-gradient(rgb(192, 39, 39), rgba(255,255,255,.1) 2px, transparent 40px),
+    radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 2px, transparent 30px);
+    background-size: 550px 550px, 350px 350px, 250px 250px, 150px 150px;
+    background-position: 0 0, 40px 60px, 130px 270px, 70px 100px;
+} 
+
+
+#core {
+    width: 80vw;
+    height: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: white;
+}
+
+.defaultTitle {
+    font-family: "courier-std";
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.defaultText {
+    font-family: "courier-std";
+    font-weight: 400;
+}
+
+header {
+    flex-basis: 1000px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+}
+.headBorder {
+    background-color: black;
+    flex-basis: 150px;
+    height: 100px;
+    transition: all .3s ease;
+    cursor: crosshair;
+}
+.headContent {
+    background-color: white;
+    flex-basis: 150px;
+    height: 98px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all .6s ease;
+}
+.headBorder:nth-child(even) {
+    height: 102px;
+}
+.headBorder:hover {
+    background-color: crimson;
+    height: 110px;
+}
+.headContent:hover {
+    background-color: crimson;
+    color: white;
+}
+
+.headBorderX {
+    cursor: crosshair;
+    background-color: black;
+    min-width: 150px;
+    height: 100px;
+    clip-path: polygon(0 0,100% 0,100% 100%,0px 100%,25px calc(100% - 25px),0 calc(100% - 0px));
+}
+.headContentX {
+    background-color: white;
+    width: 125%;
+    height: 98px;
+    clip-path: polygon(0 0,100% 0,100% 100%,0px 100%,25px calc(100% - 25px),0 calc(100% - 0px));
+    display: flex;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all .6s ease;
+}
+.headBorderX:hover {
+    clip-path: polygon(0 0,100% 0,100% 100%,50px 100%,0 calc(100% - 50px));
+    background-color: crimson;
+}
+.headContentX:hover {
+    clip-path: polygon(0 0,100% 0,100% 100%,50px 100%,0 calc(100% - 50px));
+    background-color: crimson;
+    color: white;
+}
+.headBorderY {
+    cursor: crosshair;
+    background-color: black;
+    min-width: 150px;
+    height: 100px;
+    clip-path: polygon(0 0,100% 0,100% calc(100% - 50px),calc(100% - 50px) 100%,0 100%);
+}
+.headContentY{
+    background-color: white;
+    width: 90%;
+    height: 98px;
+    clip-path: polygon(0 0,100% 0,100% calc(100% - 50px),calc(100% - 50px) 100%,0 100%);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all .6s ease;
+}
+.headBorderY:hover {
+    background-color: crimson;
+}
+.headContentY:hover {
+    background-color: crimson;
+    color: white;
+}
+
+
+
+
+main {
+    background-color: black;
+    flex-basis: 1000px;
+    height: 1000px;
+    align-content: flex-end;
+    clip-path: polygon(0 0,calc(100% - 80px) 0,100% 80px,100% 100%,0 100%);
+    transition: all .3s ease;
+}
+main:hover {
+    background-color: crimson;
+}
+.mainContent {
+    background-color: white;
+    width: 98%;
+    height: 99.8%;
+    clip-path: polygon(0 0,calc(100% - 80px) 0,100% 80px,100% 100%,0 100%);
+    padding:40px 20px 0px 0px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+
+
+.defaultBorder {
+    cursor: crosshair;
+    background-color: black;
+    width: 250px;
+    height: 350px;
+    align-content: flex-end;
+    clip-path: polygon(0 0,calc(100% - 50px) 0,100% 50px,100% 100%,0 100%);
+    transition: all .3s ease;
+}
+
+.defaultContainer {
+    background-color: white;
+    width: 240px;
+    height: 348px;
+    clip-path: polygon(0 0,calc(100% - 50px) 0,100% 50px,100% 100%,0 100%);
+    padding: 15px 50px 0px 5px;
+    transition: all .3s ease;
+}
+
+.defaultBorder:hover {
+    color: crimson;
+    background-color: crimson;
+    transform: translate(10px, 10px);
+}
+
+.defaultContainer:hover {
+    color: crimson;
+    transform: translate(-7px, 0px);
+}
+
+
+
+.thinBorder {
+    cursor: crosshair;
+    margin-top: 40px;
+    background-color: black;
+    width: 450px;
+    height: 100px;
+    align-content: flex-end;
+    clip-path: polygon(0 0,calc(100% - 30px) 0,100% 30px,100% 100%,0 100%);
+    transition: all .3s ease;
+}
+.thinContainer {
+    background-color: white;
+    width: 440px;
+    height: 98px;
+    clip-path: polygon(0 0,calc(100% - 30px) 0,100% 30px,100% 100%,0 100%);
+    padding: 15px 50px 0px 5px;
+    transition: all .3s ease;
+}
+
+.thinBorder:hover {
+    color: crimson;
+    background-color: crimson;
+    transform: translate(10px, 10px);
+}
+.thinContainer:hover {
+    color: crimson;
+    transform: translate(-7px, 0px);
+}
+
+
+.largeBorder {
+    cursor: crosshair;
+    margin-top: 40px;
+    background-color: black;
+    width: 900px;
+    height: 80px;
+    align-content: flex-end;
+    clip-path: polygon(0 0,calc(100% - 30px) 0,100% 30px,100% 100%,0 100%);
+    transition: all .3s ease;
+}
+.largeContainer {
+    background-color: white;
+    width: 890px;
+    height: 78px;
+    clip-path: polygon(0 0,calc(100% - 30px) 0,100% 30px,100% 100%,0 100%);
+    padding: 15px 50px 0px 5px;
+    transition: all .3s ease;
+}
+
+.largeBorder:hover {
+    color: crimson;
+    background-color: crimson;
+    transform: translate(10px, 10px);
+}
+.largeContainer:hover {
+    color: crimson;
+    transform: translate(-7px, 0px);
+}

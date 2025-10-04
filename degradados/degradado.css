@@ -1,0 +1,74 @@
+body{
+    background-color: rgb(58, 57, 65);
+}
+
+div{
+    width: 100%;
+    height: 150px;
+    margin-top: 50px;    
+}
+
+.caja1{
+    background-image: 
+     linear-gradient(45deg, #BADA55, #6D298D);    
+}
+
+.caja2{
+    background: lightskyblue linear-gradient(90deg, rgba(0,0,0,.6), rgba(0,0,0,0));    
+}
+
+.caja3{
+    background-image: 
+     linear-gradient(rgb(36, 36, 36), lightskyblue 40%, lightskyblue 60%, rgb(36, 36, 36));    
+    background-size: 70px 100px;
+}
+
+.caja4{
+    background-image: 
+     linear-gradient(purple 50%, lightgreen 50%, rgb(26, 134, 161));    
+}
+
+.caja5{
+    background-image: 
+     linear-gradient(purple 50%, lightgreen 50%);
+     background-size: 30px 50px;
+}
+
+.caja6{
+    background: rgb(133, 49, 49) repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(255,255,255,.5) 35px, rgba(255,255,255,.5)70px)
+}
+
+.caja7{
+    background: repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(255,255,255,.5) 35px, rgba(255,255,255,.5)70px),
+                repeating-linear-gradient(-45deg, transparent, transparent 35px, rgba(255,255,255,.5) 35px, rgba(255,255,255,.5)70px),
+                rgba(178, 105, 180, 0.733);
+}
+
+.caja8{
+    background: radial-gradient(circle, rgb(184, 91, 184), rgb(9, 9, 78) 20%, rgb(150, 65, 150) 40%,rgb(44, 44, 105) 60%)  
+}
+
+.caja9{
+    background: radial-gradient(circle, yellow, yellow 20%, purple 20%,purple 40%, yellow 40%, yellow 60%, purple 60%);
+    background-size: 16%;  
+}
+
+.caja10{
+    background: repeating-radial-gradient(circle at top left, #F8CA00, #F8CA00 40px, purple 40px, purple 80px),
+    repeating-radial-gradient(circle at top right, #F8CA00, #F8CA00 40px, purple 40px, purple 80px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

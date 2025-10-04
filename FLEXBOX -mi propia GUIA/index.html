@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>GUIA FLEX</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Charm:wght@400;700&family=Great+Vibes&family=Ms+Madi&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Charm:wght@400;700&family=Great+Vibes&family=Ms+Madi&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="beginBar"></div>
+        <div class="mainBox1">
+            <div class="explainDiv"><span class="explainText">Recomiendo ir cambiando el tamaño de ventana de la página a medida que revisas la misma.</span></div>
+            <div class="aboutDiv"><span class="aboutText">Por defecto</span></div>
+            <div>
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">Flex (+)</span></div>
+            <div class="flex1">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+
+
+        <!-- Flex-Direction CONTENEDOR -->
+        <div class="mainBox1">
+            <div class="divTitle"><span class="textTitle">Flex-Direction</span></div>
+            <div class="explainDiv"><span class="explainText">Especifica como colocar los objetos en el contenedor flexible definiendo el eje principal y la direccion (normal o al reves).</span></div>
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-direction: row } (+)</span></div>
+            <div class="flexDirection1"> <!-- Flex ya tiene por defecto flex-direction:row -->
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-direction: column } (+)</span></div>
+            <div class="flexDirection2">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-direction:  row-reverse } (+)</span></div>
+            <div class="flexDirection3">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-firection: column-reverse } (+)</span></div>
+            <div class="flexDirection4">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+
+
+        <!-- Flex-Grow ELEMENTO -->
+        <div class="mainBox1">
+            <div class="divTitle"><span class="textTitle">Flex-grow</span></div>
+            <div class="explainDiv"><span class="explainText">Si añadimos flex-grow a un elemento dentro de un espacio flex, este ocupara todo el espacio disponiles.</span></div>
+            <div class="aboutDiv"><span class="aboutText">Container { flex-grow: 1 } (-)</span></div>
+            <div class="flex1">
+                <div class="container1 grow1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1 grow1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1 grow1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1 grow1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1 grow1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">Container { flex-grow: 1 } || Container:firstChild { flex-grow: 2 } (-)</span></div>
+            <div class="flex1">
+                <div class="container1 grow2"><span class="elementText">Elemento 1</span></div>
+                <div class="container1 grow2"><span class="elementText">Elemento 2</span></div>
+                <div class="container1 grow2"><span class="elementText">Elemento 3</span></div>
+                <div class="container1 grow2"><span class="elementText">Elemento 4</span></div>
+                <div class="container1 grow2"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+
+
+        <!-- Flex-basis ELEMENTO -->
+        <div class="mainBox1">
+            <div class="divTitle"><span class="textTitle">Flex-basis</span></div>
+            <div class="explainDiv"><span class="explainText">Es una especie de min-width o anchura minima, es una sugerencia para el navegador, pero si no hay espacio suficiente no se aplicara de manera completa, osea, esta anchura minima se mantiene mientras hay espacio disponible, si no reducira su tamaño.</span></div>
+            <div class="aboutDiv"><span class="aboutText">Container { flex-basis: 240px } (-)</span></div>
+            <div class="flex1">
+                <div class="container1 basis1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1 basis1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1 basis1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1 basis1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1 basis1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+
+
+        <!-- Flex-shrink ELEMENTO -->
+        <div class="mainBox1">
+            <div class="divTitle"><span class="textTitle">Flex-shrink</span></div>
+            <div class="explainDiv"><span class="explainText">Podemos controlar la forma en la que un elemto se reduce cuando no hay espacio suficiente. Por ejemplo, podemos hacer que elemento1 no se reduzca nada, o menos que el resto de elementos</span></div>
+            <div class="aboutDiv"><span class="aboutText">Container { flex-basis: 245px, flex-shrink: 1 } || Container: firstChild { flex-shrink: 0 } (-)</span></div>
+            <div class="flex1">
+                <div class="container1 shrink1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1 shrink1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1 shrink1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1 shrink1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1 shrink1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">Container { flex-basis: 245px, flex-shrink: 1 } || Container: firstChild { flex-shrink: 2 } (-)</span></div>
+            <div class="flex1">
+                <div class="container1 shrink2"><span class="elementText">Elemento 1</span></div>
+                <div class="container1 shrink2"><span class="elementText">Elemento 2</span></div>
+                <div class="container1 shrink2"><span class="elementText">Elemento 3</span></div>
+                <div class="container1 shrink2"><span class="elementText">Elemento 4</span></div>
+                <div class="container1 shrink2"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+
+        <!-- Flex-wrap  CONTENEDOR -->
+        <div class="mainBox1">
+            <div class="divTitle"><span class="textTitle">Flex-wrap</span></div>
+            <div class="explainDiv"><span class="explainText">Cuando no hay espacio disponibles los elementos se reducen, pero con flex-wrap, en vez de reducirse haran un salto de linea.</span></div>
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap } || Container: { flex-basis: 240px } (+)</span></div>
+            <div class="flexWrap1">
+                <div class="container1 basis1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1 basis1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1 basis1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1 basis1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1 basis1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap } || Container: { flex-basis: 250px, flex-grow: 1 } (+)</span></div>
+            <div class="flexWrap1">
+                <div class="container1 basisAndGrow1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1 basisAndGrow1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1 basisAndGrow1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1 basisAndGrow1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1 basisAndGrow1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap } || Container: { flex-basis: 200px, flex-grow: 1 } (+)</span></div>
+            <div class="flexWrap1">
+                <div class="container1 basisAndGrow2"><span class="elementText">Elemento 1</span></div>
+                <div class="container1 basisAndGrow2"><span class="elementText">Elemento 2</span></div>
+                <div class="container1 basisAndGrow2"><span class="elementText">Elemento 3</span></div>
+                <div class="container1 basisAndGrow2"><span class="elementText">Elemento 4</span></div>
+                <div class="container1 basisAndGrow2"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap } || Container: { flex-basis: 400px, flex-grow: 1 } (+)</span></div>
+            <div class="flexWrap1">
+                <div class="container1 basisAndGrow3"><span class="elementText">Elemento 1</span></div>
+                <div class="container1 basisAndGrow3"><span class="elementText">Elemento 2</span></div>
+                <div class="container1 basisAndGrow3"><span class="elementText">Elemento 3</span></div>
+                <div class="container1 basisAndGrow3"><span class="elementText">Elemento 4</span></div>
+                <div class="container1 basisAndGrow3"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+
+        <!-- Order ELEMENTO -->
+        <div class="mainBox1">
+            <div class="divTitle"><span class="textTitle">Order</span></div>
+            <div class="explainDiv"><span class="explainText">Este sirve para ordenar los elementos en el orden que queramos, el elemento3 podria estar en la primera posicion, y el elemento1 en la ultima.</span></div>
+            <div class="aboutDiv"><span class="aboutText">Mismo estilo anterior, pero orden de elementos cambiados || container1 { order: 2 } (-)</span></div>
+            <div class="flexWrap1">
+                <div class="container1 basisAndGrow1 basisAndGrow3"><span class="elementText">Elemento 1</span></div>
+                <div class="container1 basisAndGrow1 basisAndGrow3"><span class="elementText">Elemento 2</span></div>
+                <div class="container1 basisAndGrow1 basisAndGrow3"><span class="elementText">Elemento 3</span></div>
+                <div class="container1 basisAndGrow1 basisAndGrow3"><span class="elementText">Elemento 4</span></div>
+                <div class="container1 basisAndGrow1 basisAndGrow3"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+
+        <!-- JustifyContent CONTENEDOR -->
+        <div class="mainBox1">
+            <div class="divTitle"><span class="textTitle">Justify-content</span></div>
+            <div class="explainDiv"><span class="explainText">Podemos alinear elementos al principio, al final, en el centro, o dejando espacio entre elementos.</span></div>
+            <div class="subtitleDiv"><span class="subtitleText">Flex-direction: row (Eje horizontal)</span></div>
+            <div class="aboutDiv"><span class="aboutText">BigContainer { display: flex, Justify-content: flex-start } (+)</span></div>
+            <div class="justifyRow1">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { display: flex, Justify-content: flex-end } (+)</span></div>
+            <div class="justifyRow2">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { display: flex, Justify-content: center } (+)</span></div>
+            <div class="justifyRow3">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { display: flex, Justify-content: space-between } (+)</span></div>
+            <div class="justifyRow4">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { display: flex, Justify-content: space-around } (+)</span></div>
+            <div class="justifyRow5">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="subtitleDiv"><span class="subtitleText">Flex-direction: column (Eje vertical)</span></div>
+            <div class="aboutDiv"><span class="aboutText">BigContainer { display: flex, Justify-content: flex-start, flex-direction: column } (+)</span></div>
+            <div class="justifyColumn1">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { display: flex, Justify-content: flex-end, flex-direction: column } (+)</span></div>
+            <div class="justifyColumn2">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { display: flex, Justify-content: flex-center, flex-direction: column } (+)</span></div>
+            <div class="justifyColumn3">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { display: flex, Justify-content: space-between, flex-direction: column } (+)</span></div>
+            <div class="justifyColumn4">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { display: flex, Justify-content: space-around, flex-direction: column } (+)</span></div>
+            <div class="justifyColumn5">
+                <div class="container1"><span class="elementText">Elemento 1</span></div>
+                <div class="container1"><span class="elementText">Elemento 2</span></div>
+                <div class="container1"><span class="elementText">Elemento 3</span></div>
+                <div class="container1"><span class="elementText">Elemento 4</span></div>
+                <div class="container1"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+
+        <!-- Align-items CONTENEDOR -->
+        <!-- Flex-direction: column -->
+        <div class="mainBox1">
+            <div class="divTitle"><span class="textTitle">Align-items</span></div>
+            <div class="explainDiv"><span class="explainText">Para alinear los elementos en el eje cruzado, en el caso de row su eje cruzado seria vertical, en el caso de column seria horizontal.</span></div>
+            <div class="subtitleDiv"><span class="subtitleText">Flex-direction: row (Alinear al eje vertical)</span></div>
+            <div class="aboutDiv"><span class="aboutText">BigContainer { display: flex, height: 250px } ( NO ALIGN-ITEMS )</span></div>
+            <div class="alignRow1">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { align-items: stretch } ( Estirar hasta llenar el espacio disponible ) (+)</span></div>
+            <div class="alignRow2">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { align-items: flex-start } (+)</span></div>
+            <div class="alignRow3">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { align-items: flex-end } (+)</span></div>
+            <div class="alignRow4">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { align-items: center } (+)</span></div>
+            <div class="alignRow5">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { align-items: baseline } ( Alinear a la linea base tipografica ) (+)</span></div>
+            <div class="alignRow6">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <!-- flex-direction: Column -->
+        <div class="mainBox1">
+            <div class="subtitleDiv"><span class="subtitleText">Flex-direction: column (Alinear al eje horizontal)</span></div>
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-direction: column } ( NO ALIGN-ITEMS )</span></div>
+            <div class="alignColumn1">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { align-items: stretch, flex-direction: column } (+)</span></div>
+            <div class="alignColumn2">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { align-items: flex-start, flex-direction: column } (+)</span></div>
+            <div class="alignColumn3">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { align-items: flex-end, flex-direction: column } (+)</span></div>
+            <div class="alignColumn4">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { align-items: center, flex-direction: column } (+)</span></div>
+            <div class="alignColumn5">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { align-items: baseline, flex-direction: column } ( Alinear a la linea base tipografica ) (+)</span></div>
+            <div class="alignColumn6">
+                <div class="container4"><span class="elementText">Elemento 1</span></div>
+                <div class="container4"><span class="elementText">Elemento 2</span></div>
+                <div class="container4"><span class="elementText">Elemento 3</span></div>
+                <div class="container4"><span class="elementText">Elemento 4</span></div>
+                <div class="container4"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+
+        <!-- Special Align-content -->
+        <div class="mainBox1">
+            <div class="divTitle"><span class="textTitle">Align-content</span></div>
+            <div class="explainDiv"><span class="explainText">Tambien sirve para gestionar el espacio sobrante en el eje cruzado pero cuando tenemos mas de una linea de contenido.</span></div>
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap, align-content: stretch } (+)</span></div>
+            <div class="alignSpecial1">
+                <div class="container2"><span class="elementText">Elemento 1</span></div>
+                <div class="container2"><span class="elementText">Elemento 2</span></div>
+                <div class="container2"><span class="elementText">Elemento 3</span></div>
+                <div class="container2"><span class="elementText">Elemento 4</span></div>
+                <div class="container2"><span class="elementText">Elemento 5</span></div>
+                <div class="container2"><span class="elementText">Elemento 6</span></div>
+                <div class="container2"><span class="elementText">Elemento 7</span></div>
+                <div class="container2"><span class="elementText">Elemento 8</span></div>
+                <div class="container2"><span class="elementText">Elemento 9</span></div>
+                <div class="container2"><span class="elementText">Elemento 10</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap, align-content: flex-start } (+)</span></div>
+            <div class="alignSpecial2">
+                <div class="container2"><span class="elementText">Elemento 1</span></div>
+                <div class="container2"><span class="elementText">Elemento 2</span></div>
+                <div class="container2"><span class="elementText">Elemento 3</span></div>
+                <div class="container2"><span class="elementText">Elemento 4</span></div>
+                <div class="container2"><span class="elementText">Elemento 5</span></div>
+                <div class="container2"><span class="elementText">Elemento 6</span></div>
+                <div class="container2"><span class="elementText">Elemento 7</span></div>
+                <div class="container2"><span class="elementText">Elemento 8</span></div>
+                <div class="container2"><span class="elementText">Elemento 9</span></div>
+                <div class="container2"><span class="elementText">Elemento 10</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap, align-content: flex-end } (+)</span></div>
+            <div class="alignSpecial3">
+                <div class="container2"><span class="elementText">Elemento 1</span></div>
+                <div class="container2"><span class="elementText">Elemento 2</span></div>
+                <div class="container2"><span class="elementText">Elemento 3</span></div>
+                <div class="container2"><span class="elementText">Elemento 4</span></div>
+                <div class="container2"><span class="elementText">Elemento 5</span></div>
+                <div class="container2"><span class="elementText">Elemento 6</span></div>
+                <div class="container2"><span class="elementText">Elemento 7</span></div>
+                <div class="container2"><span class="elementText">Elemento 8</span></div>
+                <div class="container2"><span class="elementText">Elemento 9</span></div>
+                <div class="container2"><span class="elementText">Elemento 10</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap, align-content: center } (+)</span></div>
+            <div class="alignSpecial4">
+                <div class="container2"><span class="elementText">Elemento 1</span></div>
+                <div class="container2"><span class="elementText">Elemento 2</span></div>
+                <div class="container2"><span class="elementText">Elemento 3</span></div>
+                <div class="container2"><span class="elementText">Elemento 4</span></div>
+                <div class="container2"><span class="elementText">Elemento 5</span></div>
+                <div class="container2"><span class="elementText">Elemento 6</span></div>
+                <div class="container2"><span class="elementText">Elemento 7</span></div>
+                <div class="container2"><span class="elementText">Elemento 8</span></div>
+                <div class="container2"><span class="elementText">Elemento 9</span></div>
+                <div class="container2"><span class="elementText">Elemento 10</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap, align-content: space-between } (+)</span></div>
+            <div class="alignSpecial5">
+                <div class="container2"><span class="elementText">Elemento 1</span></div>
+                <div class="container2"><span class="elementText">Elemento 2</span></div>
+                <div class="container2"><span class="elementText">Elemento 3</span></div>
+                <div class="container2"><span class="elementText">Elemento 4</span></div>
+                <div class="container2"><span class="elementText">Elemento 5</span></div>
+                <div class="container2"><span class="elementText">Elemento 6</span></div>
+                <div class="container2"><span class="elementText">Elemento 7</span></div>
+                <div class="container2"><span class="elementText">Elemento 8</span></div>
+                <div class="container2"><span class="elementText">Elemento 9</span></div>
+                <div class="container2"><span class="elementText">Elemento 10</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap, align-content: space-around } (+)</span></div>
+            <div class="alignSpecial6">
+                <div class="container2"><span class="elementText">Elemento 1</span></div>
+                <div class="container2"><span class="elementText">Elemento 2</span></div>
+                <div class="container2"><span class="elementText">Elemento 3</span></div>
+                <div class="container2"><span class="elementText">Elemento 4</span></div>
+                <div class="container2"><span class="elementText">Elemento 5</span></div>
+                <div class="container2"><span class="elementText">Elemento 6</span></div>
+                <div class="container2"><span class="elementText">Elemento 7</span></div>
+                <div class="container2"><span class="elementText">Elemento 8</span></div>
+                <div class="container2"><span class="elementText">Elemento 9</span></div>
+                <div class="container2"><span class="elementText">Elemento 10</span></div>
+            </div>
+        </div>
+
+        <div class="mainBox1">
+            <div class="divTitle"><span class="textTitle">Align-self</span></div>
+            <div class="explainDiv"><span class="explainText">Podemos cambiar la alineacion de un solo elemento en el eje cruzado sin alterar el resto de elementos.</span></div>
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap, align-content: stretch } || container { align-self: flex-start } (-)</span></div>
+            <div class="alignItems1">
+                <div class="container3"><span class="elementText">Elemento 1</span></div>
+                <div class="container3"><span class="elementText">Elemento 2</span></div>
+                <div class="container3 alignItem1"><span class="elementText">Elemento 3</span></div>
+                <div class="container3"><span class="elementText">Elemento 4</span></div>
+                <div class="container3"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap, align-content: flex-start } || container { align-self: flex-end } (-)</span></div>
+            <div class="alignItems1">
+                <div class="container3"><span class="elementText">Elemento 1</span></div>
+                <div class="container3"><span class="elementText">Elemento 2</span></div>
+                <div class="container3 alignItem2"><span class="elementText">Elemento 3</span></div>
+                <div class="container3"><span class="elementText">Elemento 4</span></div>
+                <div class="container3"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap, align-content: flex-end } || container { align-self: center } (-)</span></div>
+            <div class="alignItems1">
+                <div class="container3"><span class="elementText">Elemento 1</span></div>
+                <div class="container3"><span class="elementText">Elemento 2</span></div>
+                <div class="container3 alignItem3"><span class="elementText">Elemento 3</span></div>
+                <div class="container3"><span class="elementText">Elemento 4</span></div>
+                <div class="container3"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap, align-content: center } || container { align-self: baseline } (-)</span></div>
+            <div class="alignItems1">
+                <div class="container3"><span class="elementText">Elemento 1</span></div>
+                <div class="container3"><span class="elementText">Elemento 2</span></div>
+                <div class="container3 alignItem4"><span class="elementText">Elemento 3</span></div>
+                <div class="container3"><span class="elementText">Elemento 4</span></div>
+                <div class="container3"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="mainBox1">
+            <div class="aboutDiv"><span class="aboutText">BigContainer { flex-wrap: wrap, align-content: space-between } || container { align-self: stretch } (-)</span></div>
+            <div class="alignSelf1">
+                <div class="container3"><span class="elementText">Elemento 1</span></div>
+                <div class="container3"><span class="elementText">Elemento 2</span></div>
+                <div class="container3 alignItem5"><span class="elementText">Elemento 3</span></div>
+                <div class="container3"><span class="elementText">Elemento 4</span></div>
+                <div class="container3"><span class="elementText">Elemento 5</span></div>
+            </div>
+        </div>
+        <div class="finalBar"></div>
+    </body>
+</html>

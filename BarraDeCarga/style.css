@@ -1,0 +1,327 @@
+.roboto-mono-regular {
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 20px;
+    font-style: normal;
+}
+
+/* Square Animations */
+
+@keyframes capAnim {
+    from {
+        transform-origin: bottom left;
+        transform: rotate(0deg);
+    }
+    to {
+        transform-origin: bottom left;
+        transform: rotate(90deg);
+    }
+}
+
+@keyframes square1anim {
+    from {
+        transform: translate(0px 0px);
+    }
+    to {
+        transform: translate(40px, 0px);
+        background-color: coral;
+    }
+}
+
+@keyframes square2anim {
+    from {
+        transform: translate(0px 0px);
+        transform: rotate(-90deg);
+    }
+    to {
+        transform: translate(60px, 0px);
+        background-color: coral;
+    }
+}
+
+@keyframes square3anim {
+    from {
+        transform: translate(0px 0px);
+        transform: rotate(-90deg);
+    }
+    to {
+        transform: translate(80px, 0px);
+        background-color: coral;
+    }
+}
+
+@keyframes square4anim {
+    from {
+        transform: translate(0px 0px);
+        transform: rotate(-90deg);
+    }
+    to {
+        transform: translate(100px, 0px);
+        background-color: coral;
+    }
+}
+
+@keyframes square5anim {
+    from {
+        transform: translate(0px 0px);
+        transform: rotate(-90deg);
+    }
+    to {
+        transform: translate(120px, 0px);
+        background-color: coral;
+    }
+}
+
+@keyframes square6anim {
+    from {
+        transform: translate(0px 0px);
+        transform: rotate(-90deg);
+    }
+    to {
+        transform: translate(140px, 0px);
+        background-color: coral;
+    }
+}
+
+@keyframes square7anim {
+    from {
+        transform: translate(0px 0px);
+        transform: rotate(-90deg);
+    }
+    to {
+        transform: translate(160px, 0px);
+        background-color: coral;
+    }
+}
+
+@keyframes square8anim {
+    from {
+        transform: translate(0px 0px);
+        transform: rotate(-90deg);
+    }
+    to {
+        transform: translate(180px, 0px);
+        background-color: coral;
+    }
+}
+
+@keyframes square9anim {
+    from {
+        transform: translate(0px 0px);
+        transform: rotate(-90deg);
+    }
+    to {
+        transform: translate(200px, 0px);
+        background-color: coral;
+    }
+}
+
+@keyframes square10anim {
+    from {
+        transform: translate(0px 0px);
+        transform: rotate(-90deg);
+    }
+    to {
+        transform: translate(220px, 0px);
+        background-color: coral;
+    }
+}
+
+/* Dot Animation */
+
+@keyframes dot1Anim {
+    from{
+        color: black;
+    }
+    to {
+        color: rgb(221, 68, 76);
+    }
+}
+
+@keyframes dot2Anim {
+    from{
+        color: black;
+    }
+    to {
+        color: rgb(221, 68, 76);
+    }
+}
+
+@keyframes dot3Anim {
+    from{
+        color: black;
+    }
+    to {
+        color: rgb(221, 68, 76);
+    }
+}
+
+/* Principal Divs */
+body {
+    background-color: rgb(110, 110, 110);
+}
+
+.mainBox {
+    margin: 0 auto;
+    width: 500px;
+    height: 60px;
+    text-align: center;
+    font-family: "Roboto Mono";
+}
+
+.squareBox {
+    margin-top: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 300px;
+    height: 20px;
+    position: relative;
+}
+
+
+
+/* Loading Squares */
+.box {
+    width: 20px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+.cap {
+    width: 3px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 17px;
+    animation: capAnim 1s ease-in;
+    animation-fill-mode: forwards;
+}
+
+.square1 {
+    width: 20px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    animation: square1anim 1s ease-in .5s;
+    animation-fill-mode: forwards;
+}
+
+.square2 {
+    width: 20px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    animation: square2anim 1s ease-in 1s;
+    animation-fill-mode: forwards;
+}
+
+.square3 {
+    width: 20px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    animation: square3anim 1s ease-in 1.5s;
+    animation-fill-mode: forwards;
+}
+
+.square4 {
+    width: 20px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    animation: square4anim 1s ease-in 2s;
+    animation-fill-mode: forwards;
+}
+
+.square5 {
+    width: 20px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    animation: square5anim 1s ease-in 2.5s;
+    animation-fill-mode: forwards;
+}
+
+.square6 {
+    width: 20px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    animation: square6anim 1s ease-in 3s;
+    animation-fill-mode: forwards;
+}
+
+.square7 {
+    width: 20px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    animation: square7anim 1s ease-in 3.5s;
+    animation-fill-mode: forwards;
+}
+
+.square8 {
+    width: 20px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    animation: square8anim 1s ease-in 4s;
+    animation-fill-mode: forwards;
+}
+
+.square9 {
+    width: 20px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    animation: square9anim 1s ease-in 4.5s;
+    animation-fill-mode: forwards;
+}
+
+.square10 {
+    width: 20px;
+    height: 20px;
+    background-color: crimson;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    animation: square10anim 1s ease-in 5s;
+    animation-fill-mode: forwards;
+}
+
+/* Loading Text*/
+
+.dot1 {
+    animation: dot1Anim 2s infinite alternate 1s;
+}
+
+.dot2 {
+    animation: dot2Anim 2s infinite alternate 1.5s;
+}
+
+.dot3 {
+    animation: dot3Anim 2s infinite alternate 2s;
+}

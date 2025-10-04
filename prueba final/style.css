@@ -1,0 +1,85 @@
+.courier-prime-regular {
+    font-family: "courier-std", monospace;
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(214, 214, 214);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+
+.asideBox {
+    width: 200px;
+    height: 150px;
+    background-color: rgb(24, 24, 24);
+    align-content: flex-start;
+}
+
+.asideBox:first-child {
+    clip-path: polygon(0 0,100% 0,100% 100%,60px 100%,0 calc(100% - 60px));
+}
+.special{
+    clip-path: polygon(0 0,100% 0,100% calc(100% - 60px),calc(100% - 60px) 100%,0 100%);
+}
+.asideBox:hover {
+    background-color: rgb(214, 214, 214);
+}
+
+
+
+
+.insideBox {
+    width: 200px;
+    height: 148px;
+    background-color: rgb(214, 214, 214);
+}
+.boxY {
+    width: 185px;
+    clip-path: polygon(0 0,100% 0,100% calc(100% - 60px),calc(100% - 60px) 100%,0 100%);
+}
+.insideBox:hover {
+    background-color: rgb(218, 33, 33);
+}
+
+
+
+
+
+
+
+
+.borderCentral {
+    margin-top: 40px;
+    margin-bottom: 50px;
+    background-color: rgb(24, 24, 24);
+    height: 1200px;
+    width: 70%;
+    clip-path: polygon(0 0,calc(100% - 80px) 0,100% 80px,100% 100%,0 100%);
+    position: relative;
+}
+
+.divCentral {
+    clip-path: polygon(0 0,calc(100% - 80px) 0,100% 80px,100% 100%,0 100%);
+    background-color: rgb(214, 214, 214);
+    height: 1200px;
+    width: 100%;
+    position: relative;
+    left: -22px;
+    top: 2px;
+    font-family: "courier-std";
+    font-weight: 700;
+    padding: 30px;
+    padding-left: 100px;
+}

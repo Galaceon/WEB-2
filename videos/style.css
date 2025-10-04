@@ -1,0 +1,7 @@
+video {
+    width: 900px;
+    border: rgb(36, 36, 36) solid 3px;
+    border-radius: 15px;
+    box-shadow: 3px 3px 15px black;
+}
+

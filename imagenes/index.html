@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+</head>
+<body>
+    <section>
+        <div><p>es porque estas emulando un dispositivo con una densidad de 2x entonces el ancho css es de 375px pero en realidad son 750px en el dispositivo, porque la densidad es de 2x, es decir cada pixel css equivale a 2 pixels de dispositivo, la imagen cargada no es la de 400w porque srcset toma en cuenta el pixel ratio, y si el atributo sizes asume que esta siempre sera 100vw, entonces la imagen realmente mide 750px en un dispositivo 2x el navegador cargara la imagen de 800w porque la ya se supero la medida de 400w y 600w y 800w es la siguiente mejor imagen</p></div>
+        <img
+        src="400.jpg"
+        alt="perritou"
+        srcset="
+            400.jpg 400w,
+            600.jpg 600w,
+            800.jpg 800w,
+            1000.jpg 1000w,
+            1200.jpg 1200w
+        "
+        sizes="(max-width:1024px) 100vw, 66vw"
+        >
+    </section>
+</body>
+</html>
